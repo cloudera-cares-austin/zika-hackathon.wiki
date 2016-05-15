@@ -35,5 +35,5 @@
 - upload the collected file to mapshaper.org
 
 
-
-
+Google drive
+https://docs.google.com/spreadsheets/d/1nEnwaIWjQh-jzjaob-U5hsQ8bV7npzzq1dfJmp2EF58/edit?usp=sharing
