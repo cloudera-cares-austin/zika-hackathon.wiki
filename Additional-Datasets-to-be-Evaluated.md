@@ -6,4 +6,5 @@ Distance of Countires from Brazil: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4
 
 Data used by another github site (http://ais.paho.org/phip/viz/ed_zika_epicurve.asp) on Zika: http://combateaedes.saude.gov.br/images/sala-de-situacao/informe_microcefalia_epidemiologico24.pdf
 
+More Data https://github.com/LogoiLab/Zika
 
