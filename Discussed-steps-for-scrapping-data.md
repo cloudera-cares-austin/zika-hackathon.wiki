@@ -30,7 +30,7 @@
   - transmission stages
 
 
-Steps for geo-mapping
+**Steps for geo-mapping**
 - collect from diva-gis.org into the appropriate format (topojson, geojson) 
 - upload the collected file to mapshaper.org
 
