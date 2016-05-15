@@ -1,4 +1,4 @@
-Basic plan
+**Basic plan**
 - Bring up observations from Brazil;
 - How did Zika spread around the country;
 - Apply lat-long to map locations previously collected;
@@ -6,7 +6,7 @@ Basic plan
 - Given a huge set of features (described into  'Analysed and collected features'), rank and select the most relevant group
   - Narrow down to at least 3 input features with well-shaped data. 
 
-Analysed and collected features
+**Analysed and collected features**
 - Population
   - Density
 - Lat-long
