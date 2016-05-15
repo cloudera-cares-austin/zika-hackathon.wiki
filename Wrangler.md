@@ -33,5 +33,5 @@ In order to submit jobs to this cluster, you must:
 
 Rstudio, Jupyter and general VNC sessions are avaiable to the Wrangler compute nodes from our visualization portal:  http://vis.tacc.utexas.edu
 
-After logging into the portal, select the Wrangler tab and follow the prompts for launching your sessions.
+After logging into the portal, select Wrangler under the 'Jobs' tab and follow the prompts for launching your sessions.
 
