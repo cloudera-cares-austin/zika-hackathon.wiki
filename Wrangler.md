@@ -8,6 +8,13 @@ Please see David Walling in conf1 for getting access to this system.
 
 We have pre-staged datasets related to this hackathon at the following location:  /data/shared/zika
 
+<pre>
+c252-101.wrangler(20)# du -ksh /data/shared/zika/*
+26G     /data/shared/zika/austin_aerial
+23M     /data/shared/zika/github
+47G     /data/shared/zika/pubmed
+</pre>
+
 In addition to the data available in github, we have included a collection of aerial photography images of the Austin area, as well as a download of the open access subset from PubMed.
 
 ## Resource Reservations
