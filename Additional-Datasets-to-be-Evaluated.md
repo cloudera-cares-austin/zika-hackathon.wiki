@@ -4,3 +4,5 @@ Brazilian monthly reports - http://portalsaude.saude.gov.br/index.php/situacao-e
 
 Distance of Countires from Brazil: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4824915/#supplemental-information
 
+Data used by another github site on Zika: http://combateaedes.saude.gov.br/images/sala-de-situacao/informe_microcefalia_epidemiologico24.pdf
+
